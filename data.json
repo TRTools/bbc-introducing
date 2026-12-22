@@ -1,6 +1,110 @@
 {
- "updated": "2026-11-16",
+ "updated": "2026-12-22",
  "episodes": [
+  {
+   "date": "2026-12-18",
+   "title": "Best of 2026, Part One",
+   "tow": null,
+   "artists": [
+    "Kiosk",
+    "Spike",
+    "The Itch",
+    "Maddie Ashman",
+    "Ex-Family",
+    "MWSOG",
+    "Group A.D.",
+    "Bathing Suits",
+    "DOSS",
+    "SISTRA",
+    "Chinwe",
+    "Oscar Browne",
+    "Ladylike",
+    "Shaking Hand",
+    "Joshua Burnside",
+    "Eddie Doyle"
+   ],
+   "source": "Apple Podcasts episode text"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "With a new Track of the Week by Tanzana",
+   "tow": "Tanzana",
+   "artists": [
+    "Flood Maritime",
+    "The Healing Power of Horses",
+    "Minor Dents",
+    "Heidi Curtis",
+    "Slate",
+    "Jackson Roy",
+    "Amber Stays Late",
+    "So Only",
+    "TYNE",
+    "cosign",
+    "VERA SACRA",
+    "Dermot Henry",
+    "Ceitidh Mac feat. Junior Brother",
+    "Joyce",
+    "Tanzana"
+   ],
+   "source": "Apple Podcasts episode text"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "BBC Introducing Live in Leeds special!",
+   "tow": null,
+   "artists": [
+    "GANS",
+    "Group A.D.",
+    "holybones",
+    "Sandhouse",
+    "La Rissa",
+    "Fashion Tips"
+   ],
+   "source": "Apple Podcasts episode text"
+  },
+  {
+   "date": "2026-11-27",
+   "title": "Heidi Curtis, Cliffords, TV For Cats and more!",
+   "tow": "Heidi Curtis",
+   "artists": [
+    "Cliffords",
+    "TV For Cats",
+    "Esme Emerson",
+    "Katie Gregson-MacLeod",
+    "Buckfast Barbie",
+    "Quinn Oulton",
+    "Ciaran Lavery and Joshua Burnside",
+    "Estrons",
+    "Floor Time",
+    "Jake Thompson",
+    "Jordan Joy",
+    "studio20",
+    "Jacob Egglestone",
+    "Heidi Curtis"
+   ],
+   "source": "Apple Podcasts episode text"
+  },
+  {
+   "date": "2026-11-20",
+   "title": "With a new Track of the Week by Katie Gregson-Macleod",
+   "tow": "Katie Gregson-Macleod",
+   "artists": [
+    "YAANG",
+    "Warm Parts",
+    "Freeza Chin & Jayemkayem feat. Faultsz",
+    "ANOTHER; COUNTRY $$$$",
+    "twst",
+    "EL RASHID",
+    "test plan",
+    "Nano Kino",
+    "Westside Cowboy",
+    "Eternal Rin",
+    "Moreish Idols",
+    "MYRY",
+    "Katie Gregson-Macleod"
+   ],
+   "source": "Apple Podcasts episode text"
+  },
   {
    "date": "2026-11-13",
    "title": "With a new Track of the Week by Another; Country $$$$",
@@ -2915,6 +3019,206 @@
    "status": "youtube",
    "checked": "2026-11-19",
    "youtube": "https://www.youtube.com/@britishbirdsband"
+  },
+  "flood-maritime": {
+   "name": "Flood Maritime",
+   "status": "none",
+   "checked": "2026-12-12",
+   "note": "no YouTube or Bandcamp found"
+  },
+  "minor-dents": {
+   "name": "Minor Dents",
+   "status": "bandcamp",
+   "bandcamp": "https://minordents.bandcamp.com/",
+   "checked": "2026-12-12",
+   "note": "no YouTube channel found; Rose Hill Records"
+  },
+  "slate": {
+   "name": "Slate",
+   "status": "none",
+   "checked": "2026-12-12",
+   "note": "ambiguous name"
+  },
+  "jackson-roy": {
+   "name": "Jackson Roy",
+   "status": "youtube",
+   "youtube": "https://www.youtube.com/@jacksonroymusic",
+   "checked": "2026-12-12",
+   "note": "official videos, London gigs"
+  },
+  "amber-stays-late": {
+   "name": "Amber Stays Late",
+   "status": "none",
+   "checked": "2026-12-12",
+   "note": "no YouTube or Bandcamp found"
+  },
+  "so-only": {
+   "name": "So Only",
+   "status": "bandcamp",
+   "bandcamp": "https://so-only.bandcamp.com/",
+   "checked": "2026-12-12",
+   "note": "no YouTube channel found"
+  },
+  "tyne": {
+   "name": "TYNE",
+   "status": "none",
+   "checked": "2026-12-12",
+   "note": "ambiguous name"
+  },
+  "vera-sacra": {
+   "name": "VERA SACRA",
+   "status": "youtube",
+   "youtube": "https://www.youtube.com/@VERASACRA",
+   "checked": "2026-12-12",
+   "note": "official video what i want"
+  },
+  "joyce": {
+   "name": "Joyce",
+   "status": "none",
+   "checked": "2026-12-12",
+   "note": "ambiguous name"
+  },
+  "tanzana": {
+   "name": "Tanzana",
+   "status": "youtube",
+   "youtube": "https://www.youtube.com/channel/UCGc00gq_SOXFsnJ1BBuNhCg",
+   "checked": "2026-12-12",
+   "note": "channel posts official video for Covet (Hideous Mink Records)"
+  },
+  "fashion-tips": {
+   "name": "Fashion Tips",
+   "status": "bandcamp",
+   "bandcamp": "https://fashiontipsband.bandcamp.com/",
+   "checked": "2026-12-12",
+   "note": "YouTube @ffashiontips not confirmed as this band"
+  },
+  "cliffords": {
+   "name": "Cliffords",
+   "status": "youtube",
+   "youtube": "https://www.youtube.com/@cliffordsmusic",
+   "checked": "2026-12-12",
+   "note": "official videos, Glastonbury 2025"
+  },
+  "tv-for-cats": {
+   "name": "TV For Cats",
+   "status": "bandcamp",
+   "bandcamp": "https://tvforcats.bandcamp.com/",
+   "checked": "2026-12-12",
+   "note": "no YouTube channel found"
+  },
+  "katie-gregson-macleod": {
+   "name": "Katie Gregson-MacLeod",
+   "status": "youtube",
+   "youtube": "https://www.youtube.com/channel/UC7d90CycB-I03jCaFK7rZog",
+   "checked": "2026-12-12",
+   "note": "Scottish singer songwriter, official artist channel"
+  },
+  "buckfast-barbie": {
+   "name": "Buckfast Barbie",
+   "status": "bandcamp",
+   "bandcamp": "https://buckfastbarbie.bandcamp.com/",
+   "checked": "2026-12-12",
+   "note": "no YouTube channel found"
+  },
+  "ciaran-lavery-and-joshua-burnside": {
+   "name": "Ciaran Lavery and Joshua Burnside",
+   "status": "youtube",
+   "youtube": "https://www.youtube.com/@JoshuaBurnside",
+   "checked": "2026-12-12",
+   "note": "joint release; links Joshua Burnside channel"
+  },
+  "estrons": {
+   "name": "Estrons",
+   "status": "youtube",
+   "youtube": "https://www.youtube.com/@ESTRONS",
+   "checked": "2026-12-12",
+   "note": "Cardiff band, BBC Introducing at SXSW"
+  },
+  "floor-time": {
+   "name": "Floor Time",
+   "status": "none",
+   "checked": "2026-12-12",
+   "note": "no YouTube or Bandcamp found"
+  },
+  "jake-thompson": {
+   "name": "Jake Thompson",
+   "status": "none",
+   "checked": "2026-12-12",
+   "note": "ambiguous name"
+  },
+  "studio20": {
+   "name": "studio20",
+   "status": "youtube",
+   "youtube": "https://www.youtube.com/@studio20.archive",
+   "checked": "2026-12-12",
+   "note": "official visualisers"
+  },
+  "jacob-egglestone": {
+   "name": "Jacob Egglestone",
+   "status": "none",
+   "checked": "2026-12-12",
+   "note": "no YouTube channel or Bandcamp found"
+  },
+  "yaang": {
+   "name": "YAANG",
+   "status": "youtube",
+   "youtube": "https://www.youtube.com/@___yaang___",
+   "checked": "2026-12-12",
+   "note": "official music videos and live sessions"
+  },
+  "warm-parts": {
+   "name": "Warm Parts",
+   "status": "bandcamp",
+   "bandcamp": "https://warmpartsband.bandcamp.com/",
+   "checked": "2026-12-12",
+   "note": "no YouTube channel found"
+  },
+  "freeza-chin-jayemkayem": {
+   "name": "Freeza Chin & Jayemkayem",
+   "status": "bandcamp",
+   "bandcamp": "https://freezachin.bandcamp.com/",
+   "checked": "2026-12-12",
+   "note": "joint release; links Freeza Chin Bandcamp (Birmingham grime)"
+  },
+  "el-rashid": {
+   "name": "EL RASHID",
+   "status": "none",
+   "checked": "2026-12-12",
+   "note": "Bandcamp elrashid found but could not confirm location"
+  },
+  "test-plan": {
+   "name": "test plan",
+   "status": "youtube",
+   "youtube": "https://www.youtube.com/@testplanband",
+   "checked": "2026-12-12",
+   "note": "official music videos"
+  },
+  "westside-cowboy": {
+   "name": "Westside Cowboy",
+   "status": "youtube",
+   "youtube": "https://www.youtube.com/@westsidecowboy",
+   "checked": "2026-12-12",
+   "note": "Glastonbury 2025 Emerging Talent winner"
+  },
+  "eternal-rin": {
+   "name": "Eternal Rin",
+   "status": "bandcamp",
+   "bandcamp": "https://eternalrin.bandcamp.com/",
+   "checked": "2026-12-12",
+   "note": "no YouTube channel found"
+  },
+  "moreish-idols": {
+   "name": "Moreish Idols",
+   "status": "youtube",
+   "youtube": "https://www.youtube.com/channel/UCvMJ_nQKNOjZSWI1HS6UKeg",
+   "checked": "2026-12-12",
+   "note": "London band, official videos"
+  },
+  "myry": {
+   "name": "MYRY",
+   "status": "none",
+   "checked": "2026-12-12",
+   "note": "channel found but could not confirm it is this artist"
   }
  }
 }
